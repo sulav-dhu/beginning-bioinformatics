@@ -36,4 +36,5 @@ The random seed is `20261118`, so the results are the same every run.
 
 ## Reference
 
-Babier, A., et al. (2022). OpenKBP-Opt: An international and reproducible evaluation of 76 knowledge-based planning pipelines. *Physics in Medicine & Biology, 67*(18), 185012. https://doi.org/10.1088/1361-6560/ac8044
+Babier, A., Mahmood, R., Zhang, B., Alves, V. G. L., Barragán-Montero, A. M., Beaudry, J., Cardenas, C. E., Chang, Y., Chen, Z., Chun, J., Diaz, K., David Eraso, H., Faustmann, E., Gaj, S., Gay, S., Gronberg, M., Guo, B., He, J., Heilemann, G., … Chan, T. C. Y. (2022). OpenKBP-Opt: An international and reproducible evaluation of 76 knowledge-based planning pipelines. Physics in Medicine & Biology, 67(18), 185012. https://doi.org/10.1088/1361-6560/ac8044
+
