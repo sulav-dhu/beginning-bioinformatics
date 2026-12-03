@@ -14,8 +14,7 @@ Bioinformatics final project, Sulav Dhungana.
 
 | File | Contents |
 | --- | --- |
-| `dose_error_prediction.ipynb` | The whole project. **Part A:** load the two data files, build one row per plan, remove empty plans, check missing values, split patients into train/validation/test. **Part B:** baselines, Ridge, Random Forest, validation results, figures, the patient-split check, and the final test (run once at the end). |
-| `data/` | Put the two data files here (not uploaded to GitHub) |
+| `dose_error_prediction.ipynb` | The whole project. **Part A:** load the two data files, build one row per plan, remove empty plans, check missing values, split patients into train/validation/test. **Part B:** baselines, Ridge, Random Forest, validation results, figures, the patient-split check, 5-fold grouped cross-validation, a check of whether PTV63 matters because of its dose or because it is missing, and the final test on 20 held-out patients. **Part C:** the five figures used in the report. |
 | `requirements.txt` | Python packages |
 | `ai_usage.md` | How AI tools were used |
 
@@ -31,7 +30,7 @@ Bioinformatics final project, Sulav Dhungana.
    - `open-kbp-opt-data/results-data/dose_error_df.csv`
    - `open-kbp-opt-data/results-data/dvh_metric_df.csv`
 
-3. **Run `dose_error_prediction.ipynb` from top to bottom.** It takes about a minute.
+3. **Run `dose_error_prediction.ipynb` from top to bottom.** It takes about two minutes.
 
 The random seed is `20261118`, so the results are the same every run.
 
